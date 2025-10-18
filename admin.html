@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Admin Panel for Brito's Grill">
+    <title>Admin Panel - Brito's Grill</title>
+    <link rel="stylesheet" href="css/styles.css">
+<script src="https://sites.super.myninja.ai/_assets/ninja-daytona-script.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <h1>🌮 Brito's Grill - Admin Panel 🌮</h1>
+            </div>
+            <nav>
+                <a href="index.html">Back to Website</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Admin Container -->
+    <div class="admin-container">
+        <!-- Login Form -->
+        <div id="login-container">
+            <div class="login-form">
+                <h2>Admin Login</h2>
+                <form id="login-form">
+                    <div class="form-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" required placeholder="Enter admin password">
+                    </div>
+                    <button type="submit" class="btn">Login</button>
+                </form>
+                <p style="margin-top: 1rem; color: #666; font-size: 0.9rem;">
+                    Default password: <code>admin123</code>
+                </p>
+            </div>
+        </div>
+
+        <!-- Admin Panel (Hidden by default) -->
+        <div id="admin-panel" class="hidden">
+            <div class="admin-panel">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+                    <h2>Admin Dashboard</h2>
+                    <button id="logout-btn" class="btn btn-secondary">Logout</button>
+                </div>
+
+                <!-- Menu Management Section -->
+                <div class="admin-section">
+                    <h3>📋 Menu Management</h3>
+                    
+                    <!-- Add/Edit Menu Item Form -->
+                    <form id="menu-form">
+                        <div class="form-group">
+                            <label for="menu-category">Category:</label>
+                            <select id="menu-category" required>
+                                <option value="">Select Category</option>
+                                <option value="Tacos">Tacos</option>
+                                <option value="Burritos">Burritos</option>
+                                <option value="Quesadillas">Quesadillas</option>
+                                <option value="Sides">Sides</option>
+                                <option value="Drinks">Drinks</option>
+                                <option value="Specials">Specials</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="menu-name">Item Name:</label>
+                            <input type="text" id="menu-name" required placeholder="e.g., Carne Asada Taco">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="menu-description">Description:</label>
+                            <textarea id="menu-description" rows="3" required placeholder="Describe the item..."></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="menu-price">Price ($):</label>
+                            <input type="number" id="menu-price" step="0.01" min="0" required placeholder="0.00">
+                        </div>
+                        
+                        <button type="submit" id="menu-submit-btn" class="btn">Add Menu Item</button>
+                        <button type="button" id="cancel-menu-btn" class="btn btn-secondary hidden">Cancel</button>
+                    </form>
+
+                    <!-- Current Menu Items -->
+                    <div class="item-list">
+                        <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--dark-color);">Current Menu Items</h4>
+                        <div id="menu-items-list">
+                            <!-- Menu items will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Schedule Management Section -->
+                <div class="admin-section">
+                    <h3>📍 Location Schedule Management</h3>
+                    
+                    <!-- Add/Edit Schedule Form -->
+                    <form id="schedule-form">
+                        <div class="form-group">
+                            <label for="schedule-day">Day:</label>
+                            <select id="schedule-day" required>
+                                <option value="">Select Day</option>
+                                <option value="Monday">Monday</option>
+                                <option value="Tuesday">Tuesday</option>
+                                <option value="Wednesday">Wednesday</option>
+                                <option value="Thursday">Thursday</option>
+                                <option value="Friday">Friday</option>
+                                <option value="Saturday">Saturday</option>
+                                <option value="Sunday">Sunday</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="schedule-time">Time:</label>
+                            <input type="text" id="schedule-time" required placeholder="e.g., 11:00 AM - 3:00 PM">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="schedule-location">Location:</label>
+                            <input type="text" id="schedule-location" required placeholder="e.g., Downtown Plaza - 5th & Main St">
+                        </div>
+                        
+                        <button type="submit" id="schedule-submit-btn" class="btn">Add Schedule</button>
+                        <button type="button" id="cancel-schedule-btn" class="btn btn-secondary hidden">Cancel</button>
+                    </form>
+
+                    <!-- Current Schedule -->
+                    <div class="item-list">
+                        <h4 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--dark-color);">Current Schedule</h4>
+                        <div id="schedule-items-list">
+                            <!-- Schedule items will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instructions -->
+                <div class="admin-section" style="background: #e3f2fd; border-left: 4px solid #2196f3;">
+                    <h3>ℹ️ Instructions</h3>
+                    <ul style="margin-left: 1.5rem; line-height: 1.8;">
+                        <li>Use the forms above to add new menu items or schedule locations</li>
+                        <li>Click "Edit" on any item to modify it</li>
+                        <li>Click "Delete" to remove an item (confirmation required)</li>
+                        <li>All changes are saved automatically and will appear on the main website</li>
+                        <li>Data is stored in your browser's local storage</li>
+                        <li>To change the admin password, you'll need to modify the localStorage directly</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Brito's Grill. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
