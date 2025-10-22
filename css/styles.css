@@ -72,6 +72,41 @@ nav a:hover {
     background-color: rgba(255, 255, 255, 0.2);
 }
 
+.image-buttons {
+  display: flex;
+  justify-content: space-between; /* space the buttons apart */
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Each image-button */
+.image-btn {
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  flex: 1; /* both take equal width */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.image-btn img {
+  width: 100%;
+  max-width: 500px; /* control image size */
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+/* Hover effect */
+.image-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
 /* Hero Section */
 .hero {
     background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
