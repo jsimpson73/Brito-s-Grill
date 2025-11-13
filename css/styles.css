@@ -74,31 +74,13 @@ nav a:hover {
 
 .image-buttons {
   display: flex;
-  justify-content: space-between; /* space the buttons apart */
+  justify-content: center; /* space the buttons apart */
   align-items: center;
   gap: 20px;
   padding: 20px;
-}
-
-/* Each image-button */
-.image-btn {
-  border: none;
-  background: none;
-  padding: 0;
-  cursor: pointer;
-  flex: 1; /* both take equal width */
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.image-btn img {
-  width: 100%;
-  max-width: 500px; /* control image size */
-  height: auto;
-  border-radius: 12px;
-  display: block;
+  width: 100%; /* or a specific width like 80% if you prefer */
+  max-width: 30%; /* optional: keeps it from stretching too wide */
+  margin: 0 auto; /* center the section */
 }
 
 /* Hover effect */
