@@ -8,128 +8,184 @@ function initializeData() {
             {
                 id: 1,
                 category: 'Tacos',
-                name: 'Carne Asada Taco',
-                description: 'Grilled marinated steak with cilantro, onions, and lime',
-                price: 3.50
+                name: 'Tostada',
+                description: 'Choice of: Steak, Pork, Ground Beef or Chicken',
+                price: 7.50
             },
             {
                 id: 2,
                 category: 'Tacos',
-                name: 'Al Pastor Taco',
-                description: 'Marinated pork with pineapple, cilantro, and onions',
-                price: 3.50
+                name: 'Taco',
+                description: 'Choice of: Steak, Pork, Ground Beef or Chicken',
+                price: 4.00
             },
             {
                 id: 3,
-                category: 'Tacos',
-                name: 'Pollo Asado Taco',
-                description: 'Grilled chicken with fresh toppings',
-                price: 3.25
+                category: 'Burritos',
+                name: 'Burrito',
+                description: 'Choice of: Steak, Pork, Ground Beef or Chicken',
+                price: 7.00
             },
             {
                 id: 4,
-                category: 'Tacos',
-                name: 'Carnitas Taco',
-                description: 'Slow-cooked pork with traditional seasonings',
-                price: 3.50
+                category: 'Burritos',
+                name: 'Burrito Bowl',
+                description: 'Choice of: Steak, Pork, Ground Beef or Chicken',
+                price: 8.00
             },
             {
                 id: 5,
-                category: 'Tacos',
-                name: 'Fish Taco',
-                description: 'Crispy battered fish with cabbage slaw and chipotle mayo',
-                price: 4.00
+                category: 'Burritos',
+                name: 'Quesadilla',
+                description: 'Choice of: Steak, Pork, Ground Beef or Chicken',
+                price: 7.00
             },
             {
                 id: 6,
                 category: 'Burritos',
-                name: 'California Burrito',
-                description: 'Carne asada, fries, cheese, sour cream, and guacamole',
-                price: 9.99
+                name: 'Bad Ass Burrito',
+                description: 'With Rice & Beans',
+                price: 9.00
             },
             {
                 id: 7,
-                category: 'Burritos',
-                name: 'Bean & Cheese Burrito',
-                description: 'Refried beans and melted cheese',
-                price: 6.99
+                category: 'Nachos',
+                name: 'Bad Ass Nacho',
+                description: 'With Homemade Chips',
+                price: 9.00
             },
             {
                 id: 8,
-                category: 'Burritos',
-                name: 'Chicken Burrito',
-                description: 'Grilled chicken, rice, beans, cheese, and salsa',
-                price: 8.99
+                category: 'Nachos',
+                name: 'Loaded Nachos',
+                description: 'With Homemade Chips',
+                price: 7.00
             },
             {
                 id: 9,
-                category: 'Burritos',
-                name: 'Veggie Burrito',
-                description: 'Grilled vegetables, rice, beans, and guacamole',
-                price: 7.99
+                category: 'Nachos',
+                name: 'Meat Nachos',
+                description: 'Choice of: Steak, Pork, Ground Beef or Chicken',
+                price: 7.00
             },
             {
                 id: 10,
-                category: 'Quesadillas',
-                name: 'Cheese Quesadilla',
-                description: 'Melted cheese in a grilled flour tortilla',
-                price: 5.99
+                category: 'Wraps',
+                name: 'Chicken Bacon Ranch Wrap',
+                description: 'With Rice & Beans',
+                price: 8.00
             },
             {
                 id: 11,
-                category: 'Quesadillas',
-                name: 'Chicken Quesadilla',
-                description: 'Grilled chicken and cheese',
-                price: 7.99
+                category: 'Wraps',
+                name: 'Steak Dinner (with Rice & Beans)',
+                description: 'With Rice & Beans',
+                price: 8.00
             },
             {
                 id: 12,
-                category: 'Quesadillas',
-                name: 'Carne Asada Quesadilla',
-                description: 'Grilled steak and cheese',
-                price: 8.99
+                category: 'Wraps',
+                name: 'Taco Dinner (with Rice & Beans)',
+                description: 'With Rice & Beans',
+                price: 8.00
             },
             {
                 id: 13,
-                category: 'Sides',
-                name: 'Chips & Guacamole',
-                description: 'Fresh tortilla chips with homemade guacamole',
-                price: 5.99
+                category: 'Quesadillas',
+                name: 'Cheese Quesadilla',
+                description: 'Plain cheese quesadilla',
+                price: 5.00
             },
             {
                 id: 14,
-                category: 'Sides',
-                name: 'Chips & Salsa',
-                description: 'Fresh tortilla chips with house salsa',
-                price: 3.99
+                category: 'Quesadillas',
+                name: 'Chicken Quesadilla',
+                description: 'With chicken',
+                price: 7.00
             },
             {
                 id: 15,
-                category: 'Sides',
-                name: 'Rice & Beans',
-                description: 'Mexican rice and refried beans',
-                price: 3.99
+                category: 'Quesadillas',
+                name: 'Steak Quesadilla',
+                description: 'With steak',
+                price: 8.00
             },
             {
                 id: 16,
-                category: 'Drinks',
-                name: 'Horchata',
-                description: 'Traditional rice-based drink',
-                price: 2.99
+                category: 'Quesadillas',
+                name: 'Fajita Quesadilla',
+                description: 'With fajita vegetables',
+                price: 8.00
             },
             {
                 id: 17,
-                category: 'Drinks',
-                name: 'Jamaica',
-                description: 'Hibiscus flower tea',
-                price: 2.99
+                category: 'Quesadillas',
+                name: 'Fajita Burrito',
+                description: 'With fajita vegetables',
+                price: 8.00
             },
             {
                 id: 18,
+                category: 'Specialty',
+                name: 'Chicken Chipotle Wrap',
+                description: 'Spicy chipotle chicken wrap',
+                price: 8.00
+            },
+            {
+                id: 19,
+                category: 'Specialty',
+                name: 'Torta',
+                description: 'Mexican sandwich',
+                price: 8.00
+            },
+            {
+                id: 20,
+                category: 'Specialty',
+                name: 'Chimichanga Taco',
+                description: 'Deep fried taco',
+                price: 5.00
+            },
+            {
+                id: 21,
+                category: 'Sides',
+                name: 'Elotes',
+                description: 'Mexican street corn',
+                price: 5.00
+            },
+            {
+                id: 22,
+                category: 'Sides',
+                name: 'Tamales',
+                description: 'Traditional tamales',
+                price: 5.00
+            },
+            {
+                id: 23,
+                category: 'Sides',
+                name: 'Elote',
+                description: 'Single corn on the cob',
+                price: 3.00
+            },
+            {
+                id: 24,
                 category: 'Drinks',
-                name: 'Soft Drinks',
-                description: 'Coke, Sprite, or Fanta',
-                price: 1.99
+                name: 'Pepsi',
+                description: 'Pepsi soda',
+                price: 1.50
+            },
+            {
+                id: 25,
+                category: 'Drinks',
+                name: 'Diet Pepsi',
+                description: 'Diet Pepsi soda',
+                price: 1.50
+            },
+            {
+                id: 26,
+                category: 'Drinks',
+                name: 'Mountain Dew',
+                description: 'Mountain Dew soda',
+                price: 1.50
             }
         ];
         localStorage.setItem('britoMenu', JSON.stringify(defaultMenu));

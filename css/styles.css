@@ -28,7 +28,7 @@ body {
 header {
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     color: white;
-    padding: 2rem 0;
+    padding: 1rem 0;
     box-shadow: var(--box-shadow);
     position: sticky;
     top: 0;
@@ -44,7 +44,7 @@ header {
 
 .logo h1 {
     font-size: 2.5rem;
-    margin-bottom: 0.5rem;
+    margin-bottom: 0.3rem;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
@@ -55,7 +55,7 @@ header {
 }
 
 nav {
-    margin-top: 1rem;
+    margin-top: 0.5rem;
 }
 
 nav a {
